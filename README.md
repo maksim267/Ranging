@@ -372,6 +372,3 @@ else:
 * Feature importance tracking
 * Regular retraining schedule
 
----
-
-If you'd like, I can also prepare a **PDF**, **README.md**, **presentation**, or **diagram** version of this document.
